@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.83c6d6ef.css",
+    "main.js": "/static/js/main.e4fe39c0.js",
+    "static/media/Lalezar.ttf": "/static/media/Lalezar.241ca811c53de4ed36a4.ttf",
+    "static/media/Yekan.ttf": "/static/media/Yekan.012789e6e9f8b9a4929f.ttf",
+    "static/media/hero.svg": "/static/media/hero.24d8171c233edfbedf66e8db29c49c04.svg",
+    "index.html": "/index.html",
+    "main.83c6d6ef.css.map": "/static/css/main.83c6d6ef.css.map",
+    "main.e4fe39c0.js.map": "/static/js/main.e4fe39c0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.83c6d6ef.css",
+    "static/js/main.e4fe39c0.js"
+  ]
+}

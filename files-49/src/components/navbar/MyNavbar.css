@@ -1,0 +1,9 @@
+.site-navbar { background: rgba(255,255,255,.92); border-bottom: 1px solid var(--color-border); box-shadow: 0 4px 18px rgba(18,49,58,.04); backdrop-filter: blur(12px); }
+.brand-mark { display: inline-flex; align-items: center; gap: 10px; color: var(--color-ink); text-decoration: none; font-size: 1.35rem; }
+.brand-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--color-primary); color: #fff; }
+.site-navbar .navbar-toggler { border: 1px solid var(--color-border); padding: 8px 10px; }
+.site-navbar .nav-link { display: inline-flex; align-items: center; gap: 7px; margin: 0 3px; padding: 10px 13px !important; color: var(--color-muted); border-radius: 10px; transition: background .2s ease, color .2s ease; }
+.site-navbar .nav-link svg { font-size: 1.05rem; }
+.site-navbar .nav-link:hover, .site-navbar .nav-link.active { background: var(--color-surface-soft); color: var(--color-primary-dark); }
+.site-navbar .nav-link.active { font-weight: 700; }
+@media (max-width: 767px) { .site-navbar .nav-link { margin: 3px 0; } .brand-mark { font-size: 1.15rem; } }

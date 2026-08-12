@@ -1,0 +1,36 @@
+@font-face {
+  font-family: 'Lalezar';
+  src: url('./assets/fonts/Lalezar.ttf');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Yekan';
+  src: url('./assets/fonts/Yekan.ttf');
+  font-display: swap;
+}
+:root {
+  --color-primary: #0d9488;
+  --color-primary-dark: #0f766e;
+  --color-accent: #d97706;
+  --color-ink: #12313a;
+  --color-muted: #5b6b73;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f0fdfa;
+  --color-border: #d6e7e6;
+  --color-danger: #b42318;
+  --shadow-sm: 0 6px 18px rgba(18, 49, 58, .08);
+  --shadow-md: 0 16px 36px rgba(18, 49, 58, .12);
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Yekan', sans-serif; }
+html { scroll-behavior: smooth; }
+body { background: #fbfefd; color: var(--color-ink); direction: rtl; line-height: 1.7; overflow-x: hidden; }
+button, a, input, textarea, select { font: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid rgba(217, 119, 6, .55); outline-offset: 3px; }
+.skip-link { position: fixed; top: 8px; right: 8px; z-index: 1000; padding: 10px 16px; background: var(--color-ink); color: #fff; border-radius: 10px; transform: translateY(-150%); transition: transform .2s ease; }
+.skip-link:focus { transform: translateY(0); }
+.page-main { min-height: 55vh; }
+.lalezar { font-family: 'Lalezar'; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

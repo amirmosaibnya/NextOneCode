@@ -1,0 +1,17 @@
+.articleLayout { padding: 64px 0 24px; align-items: start; }
+.articleMetaCard { position: sticky; top: 92px; overflow: hidden; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); box-shadow: var(--shadow-md); }
+.articleMetaCard > img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; background: var(--color-surface-soft); }
+.articleMetaCard h2 { padding: 18px 18px 10px; font-size: 1.25rem; line-height: 1.5; }
+.articleFacts { padding: 0 18px; }
+.articleFacts p { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 8px; padding: 10px 0; margin: 0; border-bottom: 1px solid var(--color-border); color: var(--color-muted); font-size: .88rem; }
+.articleFacts b { color: var(--color-ink); }
+.articleActions { display: flex; gap: 10px; padding: 18px; }
+.articleActions .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; flex: 1; border-radius: 10px; }
+.articleContent { max-width: 760px; }
+.articleContent h1 { font-family: 'Lalezar'; font-size: clamp(2.2rem, 4vw, 3.6rem); line-height: 1.3; margin: 4px 0 16px; }
+.articleLead { font-size: 1.1rem; color: var(--color-muted); padding-bottom: 22px; border-bottom: 1px solid var(--color-border); }
+.articleBody { font-size: 1.05rem; line-height: 2; color: #294650; }
+.articleBody p { margin-bottom: 22px; }
+.articleBody h2 { font-size: 1.45rem; margin: 34px 0 12px; }
+.articleLoading { margin-top: 64px; }
+@media (max-width: 991px) { .articleMetaCard { position: static; } }

@@ -1,0 +1,5 @@
+.heroBoxContainer { min-height: 118px; padding: 18px; background: rgba(255,255,255,.8); border: 1px solid rgba(255,255,255,.95); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); margin: auto; transition: transform .2s ease, box-shadow .2s ease; }
+.heroBoxContainer:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.heroBoxHeader { display: flex; align-items: center; justify-content: flex-start; color: var(--color-primary-dark); }
+.heroBoxHeader .heroBoxTitle { padding-right: 10px; font-size: 1rem; }
+.heroBoxContainer .heroBoxCount { font-size: 2rem; font-weight: bold; text-align: right; color: var(--color-primary-dark); margin: 8px 0 0; }

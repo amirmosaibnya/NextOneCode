@@ -1,0 +1,7 @@
+.aboutHero { max-width: 800px; padding: 76px 0 46px; }
+.aboutHero h1 { font-family: 'Lalezar'; font-size: clamp(2.3rem, 5vw, 4.4rem); line-height: 1.25; margin: 6px 0 16px; }
+.aboutHero > p:last-child { color: var(--color-muted); font-size: 1.12rem; }
+.aboutValues article { height: 100%; padding: 26px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); box-shadow: var(--shadow-sm); }
+.aboutValues svg { width: 42px; height: 42px; padding: 9px; border-radius: 11px; background: var(--color-surface-soft); color: var(--color-primary-dark); }
+.aboutValues h2 { font-size: 1.2rem; margin: 18px 0 8px; }
+.aboutValues p { color: var(--color-muted); margin: 0; }

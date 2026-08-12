@@ -1,0 +1,12 @@
+.formPage { max-width: 860px; margin: 0 auto; padding: 58px 0 20px; }
+.formIntro { margin-bottom: 24px; }
+.formIntro h1 { font-family: 'Lalezar'; font-size: clamp(2rem, 4vw, 3.1rem); margin-bottom: 8px; }
+.formIntro p:last-child { color: var(--color-muted); }
+.articleForm { display: grid; gap: 20px; padding: clamp(20px, 4vw, 36px); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+.formGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.articleForm label { font-weight: 700; margin-bottom: 7px; }
+.articleForm .form-control { min-height: 48px; border-color: var(--color-border); border-radius: 10px; }
+.articleForm textarea.form-control { min-height: 110px; resize: vertical; }
+.articleForm .form-control:focus { border-color: var(--color-primary); box-shadow: 0 0 0 .2rem rgba(13,148,136,.14); }
+.primaryAction { justify-self: start; min-height: 48px; padding: 10px 22px; border: 0; background: var(--color-primary) !important; border-radius: 10px; font-weight: 700; }
+@media (max-width: 650px) { .formGrid { grid-template-columns: 1fr; } .primaryAction { width: 100%; } }
